@@ -1,0 +1,803 @@
+2026-11-28 08:39:01 | INFO | STATUS None -> STOPPED
+2026-11-28 08:39:01 | WARNING | HealthVision tat: ModuleNotFoundError: No module named 'ultralytics'
+2026-11-28 08:39:05 | INFO | App started
+2026-11-28 08:39:05 | INFO | HealthVision tat: ModuleNotFoundError: No module named 'ultralytics'
+2026-11-28 08:39:35 | INFO | App exit
+2026-11-28 08:40:43 | INFO | STATUS None -> STOPPED
+2026-11-28 08:40:50 | INFO | App started
+2026-11-28 08:46:17 | INFO | App exit
+2026-11-28 08:46:26 | INFO | STATUS None -> STOPPED
+2026-11-28 08:46:30 | INFO | App started
+2026-11-28 08:46:36 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 08:46:36 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 08:46:36 | INFO | Detection start requested
+2026-11-28 08:46:40 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 08:46:40 | INFO | WORKER_LIFECYCLE id=1 tid=9868 STARTING->RUNNING reason=init_ok elapsed=4.09s
+2026-11-28 08:46:40 | INFO | PERF run start id=20261128-084640-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 08:46:40 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 08:46:44 | INFO | WORKER_LIFECYCLE id=1 tid=9868 RUNNING->STOPPING reason=user elapsed=8.03s
+2026-11-28 08:46:44 | INFO | STOP_REQUEST id=1 tid=9868 reason=user
+2026-11-28 08:46:44 | INFO | PERF run end id=20261128-084640-FULL reason=stop frames=88 fps_avg=23.8 lat_avg=35.1ms
+2026-11-28 08:46:44 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 08:46:44 | INFO | Detection stop requested by user
+2026-11-28 08:46:44 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 08:46:44 | INFO | WORKER_LIFECYCLE id=1 tid=9868 STOPPING->STOPPED reason=user elapsed=8.91s
+2026-11-28 08:46:45 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.92s
+2026-11-28 09:03:32 | INFO | App exit
+2026-11-28 09:04:28 | INFO | STATUS None -> STOPPED
+2026-11-28 09:04:32 | INFO | App started
+2026-11-28 09:04:57 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:04:57 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:04:57 | INFO | Detection start requested
+2026-11-28 09:05:01 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:05:01 | INFO | WORKER_LIFECYCLE id=1 tid=16096 STARTING->RUNNING reason=init_ok elapsed=3.67s
+2026-11-28 09:05:01 | INFO | PERF run start id=20261128-090501-EAR mode=EAR audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:05:01 | INFO | Advisor khong khoi dong o mode EAR
+2026-11-28 09:05:01 | INFO | Detection started (worker 1) mode=EAR
+2026-11-28 09:06:07 | INFO | WORKER_LIFECYCLE id=1 tid=16096 RUNNING->STOPPING reason=user elapsed=69.89s
+2026-11-28 09:06:07 | INFO | STOP_REQUEST id=1 tid=16096 reason=user
+2026-11-28 09:06:07 | INFO | PERF run end id=20261128-090501-EAR reason=stop frames=1975 fps_avg=29.9 lat_avg=14.7ms
+2026-11-28 09:06:07 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:06:07 | INFO | Detection stop requested by user
+2026-11-28 09:06:07 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:06:07 | INFO | WORKER_LIFECYCLE id=1 tid=16096 STOPPING->STOPPED reason=user elapsed=70.20s
+2026-11-28 09:06:07 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.31s
+2026-11-28 09:07:12 | INFO | App exit
+2026-11-28 09:07:24 | INFO | STATUS None -> STOPPED
+2026-11-28 09:07:28 | INFO | App started
+2026-11-28 09:08:10 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:08:10 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:08:10 | INFO | Detection start requested
+2026-11-28 09:08:14 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:08:14 | INFO | WORKER_LIFECYCLE id=1 tid=8576 STARTING->RUNNING reason=init_ok elapsed=3.66s
+2026-11-28 09:08:14 | INFO | PERF run start id=20261128-090814-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:08:14 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:08:14 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 09:08:16 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:08:16 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:08:19 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=153.8, thu mo lai camera
+2026-11-28 09:08:19 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:08:20 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:08:23 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=154.6, thu mo lai camera
+2026-11-28 09:08:23 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:08:24 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:08:24 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:08:24 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:08:26 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:08:26 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:08:29 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=154.5, thu mo lai camera
+2026-11-28 09:08:29 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:08:30 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:08:33 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=152.6, thu mo lai camera
+2026-11-28 09:08:33 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:08:34 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:08:34 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:08:34 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:08:36 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:08:36 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:08:38 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:08:38 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:08:50 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:08:50 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:08:53 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=132.3, thu mo lai camera
+2026-11-28 09:08:53 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:08:53 | INFO | WORKER_LIFECYCLE id=1 tid=8576 RUNNING->STOPPING reason=user elapsed=43.61s
+2026-11-28 09:08:53 | INFO | STOP_REQUEST id=1 tid=8576 reason=user
+2026-11-28 09:08:53 | INFO | PERF run end id=20261128-090814-CORE reason=stop frames=985 fps_avg=25.4 lat_avg=16.4ms
+2026-11-28 09:08:53 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 09:08:53 | INFO | Detection stop requested by user
+2026-11-28 09:08:54 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:08:54 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:08:55 | INFO | WORKER_LIFECYCLE id=1 tid=8576 STOPPING->STOPPED reason=user elapsed=45.05s
+2026-11-28 09:08:55 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=1.47s
+2026-11-28 09:09:31 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:09:31 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:09:31 | INFO | Detection start requested
+2026-11-28 09:09:34 | INFO | CAMERA_OWNER acquire worker=2 gen=2
+2026-11-28 09:09:34 | INFO | WORKER_LIFECYCLE id=2 tid=16564 STARTING->RUNNING reason=init_ok elapsed=3.50s
+2026-11-28 09:09:34 | INFO | PERF run start id=20261128-090934-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:09:34 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:09:34 | INFO | Detection started (worker 2) mode=CORE
+2026-11-28 09:09:37 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:09:37 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:09:39 | INFO | WORKER_LIFECYCLE id=2 tid=16564 RUNNING->STOPPING reason=user elapsed=8.33s
+2026-11-28 09:09:39 | INFO | STOP_REQUEST id=2 tid=16564 reason=user
+2026-11-28 09:09:39 | INFO | PERF run end id=20261128-090934-CORE reason=stop frames=139 fps_avg=29.9 lat_avg=13.8ms
+2026-11-28 09:09:39 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 09:09:39 | INFO | Detection stop requested by user
+2026-11-28 09:09:40 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=worker_exit
+2026-11-28 09:09:40 | INFO | WORKER_LIFECYCLE id=2 tid=16564 STOPPING->STOPPED reason=user elapsed=8.95s
+2026-11-28 09:09:40 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=0.62s
+2026-11-28 09:09:41 | INFO | App exit
+2026-11-28 09:11:21 | INFO | STATUS None -> STOPPED
+2026-11-28 09:11:25 | INFO | App started
+2026-11-28 09:11:36 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:11:36 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:11:36 | INFO | Detection start requested
+2026-11-28 09:11:40 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:11:40 | INFO | WORKER_LIFECYCLE id=1 tid=6164 STARTING->RUNNING reason=init_ok elapsed=3.69s
+2026-11-28 09:11:40 | INFO | PERF run start id=20261128-091140-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:11:40 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:11:40 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 09:11:42 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:11:42 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:11:44 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:11:44 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:12:03 | INFO | WORKER_LIFECYCLE id=1 tid=6164 RUNNING->STOPPING reason=user elapsed=26.64s
+2026-11-28 09:12:03 | INFO | STOP_REQUEST id=1 tid=6164 reason=user
+2026-11-28 09:12:03 | INFO | PERF run end id=20261128-091140-CORE reason=stop frames=605 fps_avg=26.7 lat_avg=29.2ms
+2026-11-28 09:12:03 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:12:03 | INFO | Detection stop requested by user
+2026-11-28 09:12:03 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:12:03 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:12:04 | INFO | WORKER_LIFECYCLE id=1 tid=6164 STOPPING->STOPPED reason=user elapsed=27.53s
+2026-11-28 09:12:04 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.94s
+2026-11-28 09:12:17 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:12:17 | INFO | Detection start requested
+2026-11-28 09:12:20 | INFO | CAMERA_OWNER acquire worker=2 gen=2
+2026-11-28 09:12:20 | INFO | WORKER_LIFECYCLE id=2 tid=4032 STARTING->RUNNING reason=init_ok elapsed=3.47s
+2026-11-28 09:12:20 | INFO | PERF run start id=20261128-091220-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:12:20 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:12:20 | INFO | Detection started (worker 2) mode=CORE
+2026-11-28 09:12:23 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:12:23 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:12:25 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:12:25 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:12:36 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:12:39 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:12:58 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:13:01 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:13:08 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:13:08 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:13:10 | INFO | WORKER_LIFECYCLE id=2 tid=4032 RUNNING->STOPPING reason=user elapsed=53.83s
+2026-11-28 09:13:10 | INFO | STOP_REQUEST id=2 tid=4032 reason=user
+2026-11-28 09:13:10 | INFO | PERF run end id=20261128-091220-CORE reason=stop frames=1428 fps_avg=28.4 lat_avg=26.2ms
+2026-11-28 09:13:10 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 09:13:10 | INFO | Detection stop requested by user
+2026-11-28 09:13:11 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=worker_exit
+2026-11-28 09:13:11 | INFO | WORKER_LIFECYCLE id=2 tid=4032 STOPPING->STOPPED reason=user elapsed=54.67s
+2026-11-28 09:13:11 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=0.94s
+2026-11-28 09:13:17 | INFO | App exit
+2026-11-28 09:14:18 | INFO | STATUS None -> STOPPED
+2026-11-28 09:14:23 | INFO | App started
+2026-11-28 09:14:28 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:14:28 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:14:28 | INFO | Detection start requested
+2026-11-28 09:14:31 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:14:31 | INFO | WORKER_LIFECYCLE id=1 tid=3584 STARTING->RUNNING reason=init_ok elapsed=3.59s
+2026-11-28 09:14:31 | INFO | PERF run start id=20261128-091431-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:14:31 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:14:31 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 09:14:33 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:14:33 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:14:34 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:14:34 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:14:50 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:14:51 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:14:51 | INFO | STATUS DROWSY -> CAMERA_ERROR
+2026-11-28 09:14:52 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:14:52 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:14:56 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:14:59 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:15:04 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:15:04 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:15:06 | INFO | WORKER_LIFECYCLE id=1 tid=3584 RUNNING->STOPPING reason=user elapsed=38.62s
+2026-11-28 09:15:06 | INFO | STOP_REQUEST id=1 tid=3584 reason=user
+2026-11-28 09:15:06 | INFO | PERF run end id=20261128-091431-CORE reason=stop frames=975 fps_avg=28.1 lat_avg=24.7ms
+2026-11-28 09:15:06 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 09:15:06 | INFO | Detection stop requested by user
+2026-11-28 09:15:07 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:15:07 | INFO | WORKER_LIFECYCLE id=1 tid=3584 STOPPING->STOPPED reason=user elapsed=39.53s
+2026-11-28 09:15:07 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=1.00s
+2026-11-28 09:15:12 | INFO | App exit
+2026-11-28 09:17:16 | INFO | STATUS None -> STOPPED
+2026-11-28 09:17:20 | INFO | App started
+2026-11-28 09:18:01 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:18:01 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:18:01 | INFO | Detection start requested
+2026-11-28 09:18:05 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:18:05 | INFO | WORKER_LIFECYCLE id=1 tid=16196 STARTING->RUNNING reason=init_ok elapsed=3.64s
+2026-11-28 09:18:05 | INFO | PERF run start id=20261128-091805-EAR mode=EAR audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:18:05 | INFO | Advisor khong khoi dong o mode EAR
+2026-11-28 09:18:05 | INFO | Detection started (worker 1) mode=EAR
+2026-11-28 09:19:55 | INFO | WORKER_LIFECYCLE id=1 tid=16196 RUNNING->STOPPING reason=user elapsed=114.25s
+2026-11-28 09:19:55 | INFO | STOP_REQUEST id=1 tid=16196 reason=user
+2026-11-28 09:19:55 | INFO | PERF run end id=20261128-091805-EAR reason=stop frames=3201 fps_avg=29.0 lat_avg=17.2ms
+2026-11-28 09:19:55 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:19:55 | INFO | Detection stop requested by user
+2026-11-28 09:19:56 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:19:56 | INFO | WORKER_LIFECYCLE id=1 tid=16196 STOPPING->STOPPED reason=user elapsed=114.53s
+2026-11-28 09:19:56 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.33s
+2026-11-28 09:19:57 | INFO | App exit
+2026-11-28 09:20:32 | INFO | STATUS None -> STOPPED
+2026-11-28 09:20:37 | INFO | App started
+2026-11-28 09:21:10 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:21:10 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:21:10 | INFO | Detection start requested
+2026-11-28 09:21:14 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:21:14 | INFO | WORKER_LIFECYCLE id=1 tid=15284 STARTING->RUNNING reason=init_ok elapsed=3.61s
+2026-11-28 09:21:14 | INFO | PERF run start id=20261128-092114-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:21:14 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:21:14 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 09:21:16 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:21:16 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:21:18 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:21:18 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:21:43 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:21:48 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:22:07 | INFO | DEGRADED_ENTER cause=face_missing face_missing=True eye_occluded=False face_missing_age=0.74s selected_eyes= confirmed_occluded_eyes= roi_unavailable_eyes= both_eyes_clear=False ear_measurement_valid=False left_landmarks_valid=False right_landmarks_valid=False eye_tracker=
+2026-11-28 09:22:07 | INFO | STATUS NORMAL -> DEGRADED
+2026-11-28 09:22:11 | INFO | STATUS DEGRADED -> NORMAL
+2026-11-28 09:22:19 | INFO | WORKER_LIFECYCLE id=1 tid=15284 RUNNING->STOPPING reason=user elapsed=68.81s
+2026-11-28 09:22:19 | INFO | STOP_REQUEST id=1 tid=15284 reason=user
+2026-11-28 09:22:19 | INFO | PERF run end id=20261128-092114-CORE reason=stop frames=1739 fps_avg=26.7 lat_avg=29.9ms
+2026-11-28 09:22:19 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:22:19 | INFO | Detection stop requested by user
+2026-11-28 09:22:19 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:22:19 | INFO | WORKER_LIFECYCLE id=1 tid=15284 STOPPING->STOPPED reason=user elapsed=69.11s
+2026-11-28 09:22:20 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.39s
+2026-11-28 09:22:22 | INFO | App exit
+2026-11-28 09:22:42 | INFO | STATUS None -> STOPPED
+2026-11-28 09:22:59 | INFO | App started
+2026-11-28 09:24:11 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:24:11 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:24:11 | INFO | Detection start requested
+2026-11-28 09:24:15 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:24:15 | INFO | WORKER_LIFECYCLE id=1 tid=17904 STARTING->RUNNING reason=init_ok elapsed=3.62s
+2026-11-28 09:24:15 | INFO | PERF run start id=20261128-092415-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:24:15 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 09:24:37 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:24:37 | INFO | Advisor: muc 2 (gemini) - Bác tài đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nhé. Anh/chị có thể ghé Bệnh viện Tim Hà Nội cách đó 300 m để nghỉ ngơi.
+2026-11-28 09:24:40 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:24:56 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:24:59 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:25:17 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:25:17 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:25:19 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:25:20 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:25:24 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:25:26 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:25:28 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:25:28 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:25:31 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:25:31 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:25:36 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:25:38 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:25:44 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:25:46 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:25:51 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:25:53 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:25:58 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:25:59 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:03 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:05 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:09 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:10 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:15 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:16 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:20 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:22 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:26 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:27 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:46 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:26:46 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:26:47 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:26:47 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:26:47 | INFO | Advisor: muc 3 (gemini) - Tài xế đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ ngay nhé. Bạn có thể ghé Bệnh viện Tim Hà Nội cách đó 300 m để kiểm tra sức khỏe.
+2026-11-28 09:26:50 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:26:50 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:27:02 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:27:04 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:27:09 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:27:12 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:27:16 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:27:16 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:27:19 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=122.3, thu mo lai camera
+2026-11-28 09:27:19 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 09:27:21 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 09:27:21 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:27:21 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:27:27 | INFO | WORKER_LIFECYCLE id=1 tid=17904 RUNNING->STOPPING reason=user elapsed=196.28s
+2026-11-28 09:27:27 | INFO | STOP_REQUEST id=1 tid=17904 reason=user
+2026-11-28 09:27:27 | INFO | PERF run end id=20261128-092415-FULL reason=stop frames=2771 fps_avg=14.4 lat_avg=60.1ms
+2026-11-28 09:27:27 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:27:27 | INFO | Detection stop requested by user
+2026-11-28 09:27:28 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:27:28 | INFO | WORKER_LIFECYCLE id=1 tid=17904 STOPPING->STOPPED reason=user elapsed=196.58s
+2026-11-28 09:27:28 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.38s
+2026-11-28 09:27:56 | INFO | App exit
+2026-11-28 09:30:00 | INFO | STATUS None -> STOPPED
+2026-11-28 09:30:03 | INFO | App started
+2026-11-28 09:30:03 | INFO | BENCHMARK bat dau: modes=['EAR', 'CORE', 'FULL'] duration=60s warmup=3.0s beep_interval=0.20
+2026-11-28 09:30:04 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:30:04 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:30:04 | INFO | Detection start requested
+2026-11-28 09:30:08 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:30:08 | INFO | WORKER_LIFECYCLE id=1 tid=19560 STARTING->RUNNING reason=init_ok elapsed=3.45s
+2026-11-28 09:30:08 | INFO | PERF run start id=20261128-093008-EAR mode=EAR audio=False beep_interval=0.20 warmup=3.0s bench=60s
+2026-11-28 09:30:08 | INFO | Advisor khong khoi dong o mode EAR
+2026-11-28 09:30:08 | INFO | Detection started (worker 1) mode=EAR
+2026-11-28 09:30:11 | INFO | WORKER_LIFECYCLE id=1 tid=19560 RUNNING->STOPPING reason=user elapsed=6.84s
+2026-11-28 09:30:11 | INFO | STOP_REQUEST id=1 tid=19560 reason=user
+2026-11-28 09:30:11 | INFO | PERF run end id=20261128-093008-EAR reason=stop frames=12 fps_avg=30.0 lat_avg=9.8ms
+2026-11-28 09:30:11 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:30:11 | INFO | Detection stop requested by user
+2026-11-28 09:30:11 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:30:12 | INFO | WORKER_LIFECYCLE id=1 tid=19560 STOPPING->STOPPED reason=user elapsed=7.62s
+2026-11-28 09:30:12 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.84s
+2026-11-28 09:31:38 | INFO | App exit
+2026-11-28 09:32:57 | INFO | STATUS None -> STOPPED
+2026-11-28 09:33:00 | INFO | App started
+2026-11-28 09:33:11 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 09:33:11 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:33:11 | INFO | Detection start requested
+2026-11-28 09:33:15 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 09:33:15 | INFO | WORKER_LIFECYCLE id=1 tid=21836 STARTING->RUNNING reason=init_ok elapsed=3.41s
+2026-11-28 09:33:15 | INFO | PERF run start id=20261128-093315-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 09:33:15 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 09:33:15 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 09:33:18 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 09:33:18 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 09:33:19 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 09:33:19 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 09:33:34 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:33:35 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:33:47 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 09:33:48 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 09:34:18 | INFO | WORKER_LIFECYCLE id=1 tid=21836 RUNNING->STOPPING reason=user elapsed=66.94s
+2026-11-28 09:34:18 | INFO | STOP_REQUEST id=1 tid=21836 reason=user
+2026-11-28 09:34:18 | INFO | PERF run end id=20261128-093315-CORE reason=stop frames=1894 fps_avg=29.9 lat_avg=20.0ms
+2026-11-28 09:34:18 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 09:34:18 | INFO | Detection stop requested by user
+2026-11-28 09:34:18 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 09:34:19 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 09:34:19 | INFO | WORKER_LIFECYCLE id=1 tid=21836 STOPPING->STOPPED reason=user elapsed=67.23s
+2026-11-28 09:34:19 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.30s
+2026-11-28 09:34:21 | INFO | App exit
+2026-11-28 10:21:27 | INFO | STATUS None -> STOPPED
+2026-11-28 10:21:30 | INFO | App started
+2026-11-28 10:21:38 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:21:38 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:21:38 | INFO | Detection start requested
+2026-11-28 10:21:42 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:21:42 | INFO | WORKER_LIFECYCLE id=1 tid=21104 STARTING->RUNNING reason=init_ok elapsed=3.39s
+2026-11-28 10:21:42 | INFO | PERF run start id=20261128-102142-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:21:42 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:22:04 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:22:04 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:22:05 | INFO | Advisor: muc 2 (gemini) - Anh/chị đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nếu cần nhé. Có Bệnh viện Tim Hà Nội cách đây 300 m, anh/chị có thể ghé vào.
+2026-11-28 10:22:07 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=129.0, thu mo lai camera
+2026-11-28 10:22:07 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 10:22:08 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 10:22:08 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 10:22:08 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 10:22:11 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:22:11 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:22:13 | INFO | WORKER_LIFECYCLE id=1 tid=21104 RUNNING->STOPPING reason=user elapsed=35.25s
+2026-11-28 10:22:13 | INFO | STOP_REQUEST id=1 tid=21104 reason=user
+2026-11-28 10:22:13 | INFO | PERF run end id=20261128-102142-FULL reason=stop frames=875 fps_avg=27.6 lat_avg=20.7ms
+2026-11-28 10:22:13 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 10:22:13 | INFO | Detection stop requested by user
+2026-11-28 10:22:14 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:22:17 | ERROR | STOP_TIMEOUT id=1 tid=21104 state=STOPPING alive=True waited=3.0s stack=
+  File "C:\driver_drowsiness_c2\worker_lifecycle.py", line 113, in run_cleanups
+    fn()
+  File "C:\driver_drowsiness_c2\main.py", line 1971, in <lambda>
+    h.add_cleanup(lambda: self._close_landmarker_quiet(landmarker), "landmarker.close")
+  File "C:\driver_drowsiness_c2\main.py", line 1958, in _close_landmarker_quiet
+    lm.close()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\vision\face_landmarker.py", line 3336, in close
+    self._lib.MpFaceLandmarkerClose(self._handle)  # pyrefly: ignore[missing-attribute]
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\serial_dispatcher.py", line 74, in shutdown_aware_handler
+    return handler(*args, **kwargs)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\mediapipe_c_utils.py", line 142, in dispatcher_wrapper
+    executor.submit(dispatch_and_free).result()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 355, in wait
+    waiter.acquire()
+
+2026-11-28 10:22:17 | INFO | STATUS STOPPED -> SYSTEM ERROR
+2026-11-28 10:22:17 | ERROR | Detection stopped: stop_timeout (Không dừng được luồng camera — hãy khởi động lại ứng dụng.)
+2026-11-28 10:22:19 | INFO | WORKER_LIFECYCLE id=1 tid=21104 STOPPING->STOPPED reason=user elapsed=40.55s
+2026-11-28 10:22:19 | WARNING | ZOMBIE_RECOVERED id=1 (thread da thoat, can bam Bat dau de chay lai)
+2026-11-28 10:23:40 | INFO | App exit
+2026-11-28 10:23:46 | INFO | STATUS None -> STOPPED
+2026-11-28 10:23:49 | INFO | App started
+2026-11-28 10:24:03 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:24:03 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:24:03 | INFO | Detection start requested
+2026-11-28 10:24:07 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:24:07 | INFO | WORKER_LIFECYCLE id=1 tid=7432 STARTING->RUNNING reason=init_ok elapsed=3.38s
+2026-11-28 10:24:07 | INFO | PERF run start id=20261128-102407-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:24:07 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:24:09 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:24:09 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:24:11 | INFO | WORKER_LIFECYCLE id=1 tid=7432 RUNNING->STOPPING reason=user elapsed=7.41s
+2026-11-28 10:24:11 | INFO | STOP_REQUEST id=1 tid=7432 reason=user
+2026-11-28 10:24:11 | INFO | PERF run end id=20261128-102407-FULL reason=stop frames=107 fps_avg=27.9 lat_avg=14.7ms
+2026-11-28 10:24:11 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 10:24:11 | INFO | Detection stop requested by user
+2026-11-28 10:24:11 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:24:14 | ERROR | STOP_TIMEOUT id=1 tid=7432 state=STOPPING alive=True waited=3.0s stack=
+  File "C:\driver_drowsiness_c2\worker_lifecycle.py", line 113, in run_cleanups
+    fn()
+  File "C:\driver_drowsiness_c2\main.py", line 1971, in <lambda>
+    h.add_cleanup(lambda: self._close_landmarker_quiet(landmarker), "landmarker.close")
+  File "C:\driver_drowsiness_c2\main.py", line 1958, in _close_landmarker_quiet
+    lm.close()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\vision\face_landmarker.py", line 3336, in close
+    self._lib.MpFaceLandmarkerClose(self._handle)  # pyrefly: ignore[missing-attribute]
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\serial_dispatcher.py", line 74, in shutdown_aware_handler
+    return handler(*args, **kwargs)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\mediapipe_c_utils.py", line 142, in dispatcher_wrapper
+    executor.submit(dispatch_and_free).result()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 355, in wait
+    waiter.acquire()
+
+2026-11-28 10:24:14 | INFO | STATUS STOPPED -> SYSTEM ERROR
+2026-11-28 10:24:14 | ERROR | Detection stopped: stop_timeout (Không dừng được luồng camera — hãy khởi động lại ứng dụng.)
+2026-11-28 10:24:15 | INFO | WORKER_LIFECYCLE id=1 tid=7432 STOPPING->STOPPED reason=user elapsed=11.64s
+2026-11-28 10:24:15 | WARNING | ZOMBIE_RECOVERED id=1 (thread da thoat, can bam Bat dau de chay lai)
+2026-11-28 10:24:17 | INFO | App exit
+2026-11-28 10:24:22 | INFO | STATUS None -> STOPPED
+2026-11-28 10:24:25 | INFO | App started
+2026-11-28 10:24:33 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:24:33 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:24:33 | INFO | Detection start requested
+2026-11-28 10:24:34 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:24:34 | INFO | WORKER_LIFECYCLE id=1 tid=22104 STARTING->RUNNING reason=init_ok elapsed=0.58s
+2026-11-28 10:24:34 | INFO | PERF run start id=20261128-102434-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:24:34 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:24:36 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:24:36 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:24:38 | INFO | WORKER_LIFECYCLE id=1 tid=22104 RUNNING->STOPPING reason=user elapsed=4.52s
+2026-11-28 10:24:38 | INFO | STOP_REQUEST id=1 tid=22104 reason=user
+2026-11-28 10:24:38 | INFO | PERF run end id=20261128-102434-FULL reason=stop frames=103 fps_avg=27.2 lat_avg=16.5ms
+2026-11-28 10:24:38 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 10:24:38 | INFO | Detection stop requested by user
+2026-11-28 10:24:38 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:24:41 | ERROR | STOP_TIMEOUT id=1 tid=22104 state=STOPPING alive=True waited=3.0s stack=
+  File "C:\driver_drowsiness_c2\worker_lifecycle.py", line 113, in run_cleanups
+    fn()
+  File "C:\driver_drowsiness_c2\main.py", line 1971, in <lambda>
+    h.add_cleanup(lambda: self._close_landmarker_quiet(landmarker), "landmarker.close")
+  File "C:\driver_drowsiness_c2\main.py", line 1958, in _close_landmarker_quiet
+    lm.close()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\vision\face_landmarker.py", line 3336, in close
+    self._lib.MpFaceLandmarkerClose(self._handle)  # pyrefly: ignore[missing-attribute]
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\serial_dispatcher.py", line 74, in shutdown_aware_handler
+    return handler(*args, **kwargs)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\mediapipe_c_utils.py", line 142, in dispatcher_wrapper
+    executor.submit(dispatch_and_free).result()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 355, in wait
+    waiter.acquire()
+
+2026-11-28 10:24:41 | INFO | STATUS STOPPED -> SYSTEM ERROR
+2026-11-28 10:24:41 | ERROR | Detection stopped: stop_timeout (Không dừng được luồng camera — hãy khởi động lại ứng dụng.)
+2026-11-28 10:24:43 | ERROR | START refused: worker 1 con song (zombie)
+2026-11-28 10:24:43 | ERROR | Start aborted: supervisor refused start (worker cu con song / camera con owner)
+2026-11-28 10:24:44 | ERROR | START refused: worker 1 con song (zombie)
+2026-11-28 10:24:44 | ERROR | Start aborted: supervisor refused start (worker cu con song / camera con owner)
+2026-11-28 10:24:46 | INFO | WORKER_LIFECYCLE id=1 tid=22104 STOPPING->STOPPED reason=user elapsed=12.31s
+2026-11-28 10:24:46 | WARNING | ZOMBIE_RECOVERED id=1 (thread da thoat, can bam Bat dau de chay lai)
+2026-11-28 10:24:47 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:24:47 | INFO | STATUS SYSTEM ERROR -> NORMAL
+2026-11-28 10:24:47 | INFO | Detection start requested
+2026-11-28 10:24:51 | INFO | CAMERA_OWNER acquire worker=2 gen=2
+2026-11-28 10:24:51 | INFO | WORKER_LIFECYCLE id=2 tid=27304 STARTING->RUNNING reason=init_ok elapsed=3.23s
+2026-11-28 10:24:51 | INFO | PERF run start id=20261128-102451-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:24:51 | INFO | Detection started (worker 2) mode=FULL
+2026-11-28 10:24:53 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:24:53 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:24:54 | INFO | WORKER_LIFECYCLE id=2 tid=27304 RUNNING->STOPPING reason=user elapsed=6.98s
+2026-11-28 10:24:54 | INFO | STOP_REQUEST id=2 tid=27304 reason=user
+2026-11-28 10:24:54 | INFO | PERF run end id=20261128-102451-FULL reason=stop frames=108 fps_avg=30.1 lat_avg=11.7ms
+2026-11-28 10:24:54 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 10:24:54 | INFO | Detection stop requested by user
+2026-11-28 10:24:55 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=worker_exit
+2026-11-28 10:24:55 | INFO | WORKER_LIFECYCLE id=2 tid=27304 STOPPING->STOPPED reason=user elapsed=7.61s
+2026-11-28 10:24:55 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=0.70s
+2026-11-28 10:24:58 | INFO | App exit
+2026-11-28 10:25:02 | INFO | STATUS None -> STOPPED
+2026-11-28 10:25:05 | INFO | App started
+2026-11-28 10:25:14 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:25:14 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:25:14 | INFO | Detection start requested
+2026-11-28 10:25:15 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:25:15 | INFO | WORKER_LIFECYCLE id=1 tid=24228 STARTING->RUNNING reason=init_ok elapsed=0.59s
+2026-11-28 10:25:15 | INFO | PERF run start id=20261128-102515-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:25:15 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:25:42 | INFO | Advisor: muc 2 (gemini) - Anh/chị đang có dấu hiệu bất thường, hãy tấp xe vào nơi an toàn và gọi hỗ trợ ngay nhé. Có Bệnh viện Tim Hà Nội cách 300 m để anh/chị tham khảo.
+2026-11-28 10:25:52 | INFO | WORKER_LIFECYCLE id=1 tid=24228 RUNNING->STOPPING reason=user elapsed=37.36s
+2026-11-28 10:25:52 | INFO | STOP_REQUEST id=1 tid=24228 reason=user
+2026-11-28 10:25:52 | INFO | PERF run end id=20261128-102515-FULL reason=stop frames=171 fps_avg=4.6 lat_avg=206.1ms
+2026-11-28 10:25:52 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 10:25:52 | INFO | Detection stop requested by user
+2026-11-28 10:25:52 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:25:52 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:25:55 | ERROR | STOP_TIMEOUT id=1 tid=24228 state=STOPPING alive=True waited=3.1s stack=
+  File "C:\driver_drowsiness_c2\worker_lifecycle.py", line 113, in run_cleanups
+    fn()
+  File "C:\driver_drowsiness_c2\main.py", line 1971, in <lambda>
+    h.add_cleanup(lambda: self._close_landmarker_quiet(landmarker), "landmarker.close")
+  File "C:\driver_drowsiness_c2\main.py", line 1958, in _close_landmarker_quiet
+    lm.close()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\vision\face_landmarker.py", line 3336, in close
+    self._lib.MpFaceLandmarkerClose(self._handle)  # pyrefly: ignore[missing-attribute]
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\serial_dispatcher.py", line 74, in shutdown_aware_handler
+    return handler(*args, **kwargs)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\mediapipe\tasks\python\core\mediapipe_c_utils.py", line 142, in dispatcher_wrapper
+    executor.submit(dispatch_and_free).result()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\threading.py", line 355, in wait
+    waiter.acquire()
+
+2026-11-28 10:25:55 | INFO | STATUS NORMAL -> SYSTEM ERROR
+2026-11-28 10:25:56 | ERROR | Detection stopped: stop_timeout (Không dừng được luồng camera — hãy khởi động lại ứng dụng.)
+2026-11-28 10:25:59 | INFO | WORKER_LIFECYCLE id=1 tid=24228 STOPPING->STOPPED reason=user elapsed=44.70s
+2026-11-28 10:25:59 | WARNING | ZOMBIE_RECOVERED id=1 (thread da thoat, can bam Bat dau de chay lai)
+2026-11-28 10:26:03 | INFO | App exit
+2026-11-28 10:26:18 | INFO | STATUS None -> STOPPED
+2026-11-28 10:26:22 | INFO | App started
+2026-11-28 10:26:38 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:26:38 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:26:38 | INFO | Detection start requested
+2026-11-28 10:26:42 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:26:42 | INFO | WORKER_LIFECYCLE id=1 tid=19356 STARTING->RUNNING reason=init_ok elapsed=3.38s
+2026-11-28 10:26:42 | INFO | PERF run start id=20261128-102642-FULL mode=FULL audio=True beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 10:26:42 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:27:06 | INFO | Advisor: muc 2 (gemini) - Tôi nhận thấy anh/chị có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nếu cần. Bệnh viện Tim Hà Nội cách đây 300 m là nơi anh/chị có thể ghé qua.
+2026-11-28 10:28:21 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:28:21 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:31:30 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 10:31:30 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 10:31:31 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 10:31:31 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 10:31:44 | INFO | WORKER_LIFECYCLE id=1 tid=19356 RUNNING->STOPPING reason=user elapsed=305.42s
+2026-11-28 10:31:44 | INFO | STOP_REQUEST id=1 tid=19356 reason=user
+2026-11-28 10:31:44 | INFO | PERF run end id=20261128-102642-FULL reason=stop frames=6927 fps_avg=22.9 lat_avg=36.6ms
+2026-11-28 10:31:44 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 10:31:44 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:31:44 | INFO | Detection stop requested by user
+2026-11-28 10:31:44 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:31:44 | INFO | WORKER_LIFECYCLE id=1 tid=19356 STOPPING->STOPPED reason=user elapsed=305.70s
+2026-11-28 10:31:44 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.28s
+2026-11-28 10:33:57 | INFO | App exit
+2026-11-28 10:47:19 | INFO | STATUS None -> STOPPED
+2026-11-28 10:47:22 | INFO | App started
+2026-11-28 10:47:30 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:47:30 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:47:30 | INFO | Detection start requested
+2026-11-28 10:47:34 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:47:34 | INFO | WORKER_LIFECYCLE id=1 tid=27668 STARTING->RUNNING reason=init_ok elapsed=3.42s
+2026-11-28 10:47:34 | INFO | PERF run start id=20261128-104734-FULL mode=FULL audio=True beep_interval=0.50 warmup=0.0s bench=no
+2026-11-28 10:47:34 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:47:42 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:47:42 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:47:46 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:47:47 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:47:54 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:47:56 | INFO | Advisor: muc 2 (gemini) - Tài xế đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nếu cần. Anh/chị có thể ghé Bệnh viện Tim Hà Nội cách 300 m phía trước.
+2026-11-28 10:47:56 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:47:57 | INFO | Advisor: muc 3 (gemini) - Tài xế đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ ngay nhé! Bạn có thể ghé Bệnh viện Tim Hà Nội cách 300 m để nghỉ ngơi.
+2026-11-28 10:48:02 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:04 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:08 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:09 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:12 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:13 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:18 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:19 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:23 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:25 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:30 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:32 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:36 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:48:38 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:48:41 | INFO | WORKER_LIFECYCLE id=1 tid=27668 RUNNING->STOPPING reason=user elapsed=71.23s
+2026-11-28 10:48:41 | INFO | STOP_REQUEST id=1 tid=27668 reason=user
+2026-11-28 10:48:41 | INFO | PERF run end id=20261128-104734-FULL reason=stop frames=1991 fps_avg=29.4 lat_avg=25.2ms
+2026-11-28 10:48:41 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 10:48:41 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:48:41 | INFO | Detection stop requested by user
+2026-11-28 10:48:42 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:48:42 | INFO | WORKER_LIFECYCLE id=1 tid=27668 STOPPING->STOPPED reason=user elapsed=71.53s
+2026-11-28 10:48:42 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.39s
+2026-11-28 10:48:43 | INFO | App exit
+2026-11-28 10:49:03 | INFO | STATUS None -> STOPPED
+2026-11-28 10:49:06 | INFO | App started
+2026-11-28 10:49:09 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:49:09 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:49:09 | INFO | Detection start requested
+2026-11-28 10:49:13 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 10:49:13 | INFO | WORKER_LIFECYCLE id=1 tid=21544 STARTING->RUNNING reason=init_ok elapsed=3.38s
+2026-11-28 10:49:13 | INFO | PERF run start id=20261128-104913-FULL mode=FULL audio=True beep_interval=1.00 warmup=0.0s bench=no
+2026-11-28 10:49:13 | INFO | Detection started (worker 1) mode=FULL
+2026-11-28 10:49:16 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:18 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:22 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:25 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:29 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:30 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:33 | INFO | Advisor: muc 2 (gemini) - Anh/chị đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nhé. Có Bệnh viện Tim Hà Nội cách 300 m để anh/chị có thể ghé vào.
+2026-11-28 10:49:34 | INFO | Advisor: muc 3 (gemini) - Tài xế đang có dấu hiệu bất thường, hãy dừng xe an toàn và gọi hỗ trợ nhé! Có Bệnh viện Tim Hà Nội cách 300 m để bạn ghé vào.
+2026-11-28 10:49:34 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:36 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:41 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:44 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:49 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:50 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:49:54 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:49:57 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:50:00 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:50:03 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:50:06 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:50:08 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:50:12 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 10:50:14 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 10:50:16 | INFO | WORKER_LIFECYCLE id=1 tid=21544 RUNNING->STOPPING reason=user elapsed=66.31s
+2026-11-28 10:50:16 | INFO | STOP_REQUEST id=1 tid=21544 reason=user
+2026-11-28 10:50:16 | INFO | PERF run end id=20261128-104913-FULL reason=stop frames=1859 fps_avg=29.6 lat_avg=24.8ms
+2026-11-28 10:50:16 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 10:50:16 | INFO | Detection stop requested by user
+2026-11-28 10:50:16 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 10:50:16 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 10:50:16 | INFO | WORKER_LIFECYCLE id=1 tid=21544 STOPPING->STOPPED reason=user elapsed=66.62s
+2026-11-28 10:50:16 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.31s
+2026-11-28 10:50:17 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 10:50:17 | INFO | Detection start requested
+2026-11-28 10:50:18 | INFO | WORKER_LIFECYCLE id=2 tid=3064 STARTING->STOPPING reason=user elapsed=0.91s
+2026-11-28 10:50:18 | INFO | STOP_REQUEST id=2 tid=3064 reason=user
+2026-11-28 10:50:18 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 10:50:18 | INFO | Detection stop requested by user
+2026-11-28 10:50:20 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=acquire_failed
+2026-11-28 10:50:20 | INFO | WORKER_LIFECYCLE id=2 tid=3064 STOPPING->STOPPED reason=user elapsed=3.03s
+2026-11-28 10:50:20 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=2.22s
+2026-11-28 10:50:20 | INFO | App exit
+2026-11-28 11:12:59 | INFO | STATUS None -> STOPPED
+2026-11-28 11:13:02 | INFO | App started
+2026-11-28 11:13:37 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 11:13:37 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 11:13:37 | INFO | Detection start requested
+2026-11-28 11:13:41 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 11:13:41 | INFO | WORKER_LIFECYCLE id=1 tid=28540 STARTING->RUNNING reason=init_ok elapsed=3.44s
+2026-11-28 11:13:41 | INFO | PERF run start id=20261128-111341-EAR mode=EAR audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 11:13:41 | INFO | Advisor khong khoi dong o mode EAR
+2026-11-28 11:13:41 | INFO | Detection started (worker 1) mode=EAR
+2026-11-28 11:14:46 | INFO | WORKER_LIFECYCLE id=1 tid=28540 RUNNING->STOPPING reason=user elapsed=68.70s
+2026-11-28 11:14:46 | INFO | STOP_REQUEST id=1 tid=28540 reason=user
+2026-11-28 11:14:46 | INFO | PERF run end id=20261128-111341-EAR reason=stop frames=1949 fps_avg=29.9 lat_avg=11.9ms
+2026-11-28 11:14:46 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 11:14:46 | INFO | Detection stop requested by user
+2026-11-28 11:14:46 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 11:14:46 | INFO | WORKER_LIFECYCLE id=1 tid=28540 STOPPING->STOPPED reason=user elapsed=69.00s
+2026-11-28 11:14:46 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.36s
+2026-11-28 11:14:48 | INFO | App exit
+2026-11-28 11:15:11 | INFO | STATUS None -> STOPPED
+2026-11-28 11:15:14 | INFO | App started
+2026-11-28 11:15:32 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 11:15:32 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 11:15:32 | INFO | Detection start requested
+2026-11-28 11:15:35 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 11:15:35 | INFO | WORKER_LIFECYCLE id=1 tid=25992 STARTING->RUNNING reason=init_ok elapsed=3.42s
+2026-11-28 11:15:35 | INFO | PERF run start id=20261128-111535-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 11:15:36 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 11:15:36 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 11:15:40 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 11:15:46 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 11:15:54 | INFO | WORKER_LIFECYCLE id=1 tid=25992 RUNNING->STOPPING reason=user elapsed=21.66s
+2026-11-28 11:15:54 | INFO | STOP_REQUEST id=1 tid=25992 reason=user
+2026-11-28 11:15:54 | INFO | PERF run end id=20261128-111535-CORE reason=stop frames=535 fps_avg=29.7 lat_avg=23.3ms
+2026-11-28 11:15:54 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 11:15:54 | INFO | Detection stop requested by user
+2026-11-28 11:15:54 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 11:15:55 | INFO | WORKER_LIFECYCLE id=1 tid=25992 STOPPING->STOPPED reason=user elapsed=23.00s
+2026-11-28 11:15:55 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=1.36s
+2026-11-28 11:16:22 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 11:16:22 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 11:16:22 | INFO | Detection start requested
+2026-11-28 11:16:26 | INFO | CAMERA_OWNER acquire worker=2 gen=2
+2026-11-28 11:16:26 | INFO | WORKER_LIFECYCLE id=2 tid=30836 STARTING->RUNNING reason=init_ok elapsed=3.34s
+2026-11-28 11:16:26 | INFO | PERF run start id=20261128-111626-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 11:16:26 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 11:16:26 | INFO | Detection started (worker 2) mode=CORE
+2026-11-28 11:16:30 | INFO | STATUS NORMAL -> DROWSY
+2026-11-28 11:16:34 | INFO | STATUS DROWSY -> NORMAL
+2026-11-28 11:16:52 | INFO | WORKER_LIFECYCLE id=2 tid=30836 RUNNING->STOPPING reason=user elapsed=29.92s
+2026-11-28 11:16:52 | INFO | STOP_REQUEST id=2 tid=30836 reason=user
+2026-11-28 11:16:52 | INFO | PERF run end id=20261128-111626-CORE reason=stop frames=774 fps_avg=29.3 lat_avg=24.4ms
+2026-11-28 11:16:52 | INFO | STATUS NORMAL -> STOPPED
+2026-11-28 11:16:52 | INFO | Detection stop requested by user
+2026-11-28 11:16:52 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=worker_exit
+2026-11-28 11:16:53 | INFO | WORKER_LIFECYCLE id=2 tid=30836 STOPPING->STOPPED reason=user elapsed=30.86s
+2026-11-28 11:16:53 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=1.03s
+2026-11-28 11:16:53 | INFO | App exit
+2026-11-28 11:23:57 | INFO | STATUS None -> STOPPED
+2026-11-28 11:24:00 | INFO | App started
+2026-11-28 11:24:27 | INFO | WORKER_LIFECYCLE id=1 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 11:24:27 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 11:24:27 | INFO | Detection start requested
+2026-11-28 11:24:31 | INFO | CAMERA_OWNER acquire worker=1 gen=1
+2026-11-28 11:24:31 | INFO | WORKER_LIFECYCLE id=1 tid=29028 STARTING->RUNNING reason=init_ok elapsed=3.39s
+2026-11-28 11:24:31 | INFO | PERF run start id=20261128-112431-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 11:24:31 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 11:24:31 | INFO | Detection started (worker 1) mode=CORE
+2026-11-28 11:24:38 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:24:38 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:24:41 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=166.3, thu mo lai camera
+2026-11-28 11:24:41 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 11:24:42 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 11:24:43 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 11:24:43 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 11:24:45 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:24:45 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:24:48 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=170.3, thu mo lai camera
+2026-11-28 11:24:48 | WARNING | CAMERA_REOPEN worker=1 gen=1 reason=obstructed_long
+2026-11-28 11:24:49 | INFO | CAMERA_REOPEN_OK worker=1 gen=1
+2026-11-28 11:24:49 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 11:24:49 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 11:24:51 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:24:51 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:24:54 | INFO | WORKER_LIFECYCLE id=1 tid=29028 RUNNING->STOPPING reason=user elapsed=26.41s
+2026-11-28 11:24:54 | INFO | STOP_REQUEST id=1 tid=29028 reason=user
+2026-11-28 11:24:54 | INFO | PERF run end id=20261128-112431-CORE reason=stop frames=605 fps_avg=26.5 lat_avg=13.8ms
+2026-11-28 11:24:54 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 11:24:54 | INFO | Detection stop requested by user
+2026-11-28 11:24:54 | INFO | CAMERA_OWNER release worker=1 gen=1 reason=worker_exit
+2026-11-28 11:24:54 | INFO | WORKER_LIFECYCLE id=1 tid=29028 STOPPING->STOPPED reason=user elapsed=27.23s
+2026-11-28 11:24:54 | INFO | STOP_CONFIRMED id=1 state=STOPPED intent=user waited=0.84s
+2026-11-28 11:24:59 | INFO | WORKER_LIFECYCLE id=2 tid=- NEW->STARTING reason=user_start elapsed=0.00s
+2026-11-28 11:24:59 | INFO | STATUS STOPPED -> NORMAL
+2026-11-28 11:24:59 | INFO | Detection start requested
+2026-11-28 11:24:59 | INFO | CAMERA_OWNER acquire worker=2 gen=2
+2026-11-28 11:24:59 | INFO | WORKER_LIFECYCLE id=2 tid=20820 STARTING->RUNNING reason=init_ok elapsed=0.53s
+2026-11-28 11:24:59 | INFO | PERF run start id=20261128-112459-CORE mode=CORE audio=False beep_interval=0.20 warmup=0.0s bench=no
+2026-11-28 11:24:59 | INFO | Advisor khong khoi dong o mode CORE
+2026-11-28 11:24:59 | INFO | Detection started (worker 2) mode=CORE
+2026-11-28 11:25:02 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:25:02 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:25:04 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=172.8, thu mo lai camera
+2026-11-28 11:25:04 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:06 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:06 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 11:25:06 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 11:25:08 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:25:08 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:25:11 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=172.4, thu mo lai camera
+2026-11-28 11:25:11 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:12 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:12 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 11:25:12 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 11:25:14 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:25:14 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:25:17 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=169.4, thu mo lai camera
+2026-11-28 11:25:17 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:18 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:21 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=167.7, thu mo lai camera
+2026-11-28 11:25:21 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:22 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:25 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=166.5, thu mo lai camera
+2026-11-28 11:25:25 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:26 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:26 | INFO | CAMERA_OBSTRUCTED_CLEARED: camera frame visible again; alarm re-armed
+2026-11-28 11:25:26 | INFO | STATUS CAMERA_ERROR -> NORMAL
+2026-11-28 11:25:28 | WARNING | CAMERA_OBSTRUCTED_ENTER: camera frame classified as covered
+2026-11-28 11:25:28 | INFO | STATUS NORMAL -> CAMERA_ERROR
+2026-11-28 11:25:31 | WARNING | CAMERA_OBSTRUCTED_REOPEN: max=255 mean=169.4, thu mo lai camera
+2026-11-28 11:25:31 | WARNING | CAMERA_REOPEN worker=2 gen=2 reason=obstructed_long
+2026-11-28 11:25:32 | INFO | CAMERA_REOPEN_OK worker=2 gen=2
+2026-11-28 11:25:34 | INFO | WORKER_LIFECYCLE id=2 tid=20820 RUNNING->STOPPING reason=user elapsed=35.66s
+2026-11-28 11:25:34 | INFO | STOP_REQUEST id=2 tid=20820 reason=user
+2026-11-28 11:25:34 | INFO | PERF run end id=20261128-112459-CORE reason=stop frames=833 fps_avg=23.8 lat_avg=9.3ms
+2026-11-28 11:25:34 | INFO | STATUS CAMERA_ERROR -> STOPPED
+2026-11-28 11:25:34 | INFO | Detection stop requested by user
+2026-11-28 11:25:35 | INFO | CAMERA_OWNER release worker=2 gen=2 reason=worker_exit
+2026-11-28 11:25:35 | INFO | WORKER_LIFECYCLE id=2 tid=20820 STOPPING->STOPPED reason=user elapsed=36.22s
+2026-11-28 11:25:35 | INFO | STOP_CONFIRMED id=2 state=STOPPED intent=user waited=0.66s
+2026-11-28 11:25:39 | INFO | App exit
